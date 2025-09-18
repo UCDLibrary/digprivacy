@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Digital Identities and Privacy</name>
+      <description lang="en-US">&amp;quot;Digital identity&amp;quot; is a term that describes the presence we create online when we use digital tools. In this tutorial you will learn about how we create identities for ourselves in the digital space.&amp;nbsp;&lt;br&gt;&lt;strong&gt;By the end of this 15-minute tutorial, you will be able to:&lt;/strong&gt;1. Describe what it means to have a digital identity.&amp;nbsp;2. Evaluate the implications of using the digital space in your professional life.&amp;nbsp;3. Consider the privacy concerns of participating in digital spaces.&lt;br&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/E-i-7rBvzLfxwp7jVo66FK_ZnItHqfen" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Welcome /blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/D_dz40wl7ttK0vSY6X7IvXAFQnWvpJ0O" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Presence/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/gGBLO6Wzy3VD2Xm0_jPhvB8-lW6910n3" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Identity/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/nEcCsyX2COtcQa5VZ4WogBxFErbU0wmC" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Privacy/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/ECqzUAKCf_z-PIQc7H2yv8SQ2KlxLc1h" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Privacy and AI/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/JbVi_aJWVXjIBmAKCAs1H16zx6zgYz7M" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Summary/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/-qk5shHIO5k_slQSj7jnusEbfvtEU69B" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Digital Identity and Privacy Quiz /quiz</name>
+      <description lang="en-US">You have completed the unit on Digital Identities and Privacy. There will now be a short quiz to review what you learned. You must achieve a score of 100% to pass the quiz. You can retake the quiz as many times as you need.</description>
+    </activity>
+                                  
+<activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/-qk5shHIO5k_slQSj7jnusEbfvtEU69B/cl154yurr00a0266m6dfqxr8r" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or False: There are privacy concerns regarding the use of AI systems as they have the potential to analyse, access, and store intellectual property as well as personal information.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl154yurs00a1266mz7v4c35x</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl154yurs00a1266mz7v4c35x</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_cl154yurs00a2266md3udev40</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/-qk5shHIO5k_slQSj7jnusEbfvtEU69B/cl154rh8x0066266mmggj6t0c" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">When posting about your profession or workplace in a digital space, what should you consider? (Select all that apply).</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl154rh8x0067266m46zenscc</correctResponsePattern>
+    <correctResponsePattern>choice_cl154rh8x0068266mx80dvvgv</correctResponsePattern>
+    <correctResponsePattern>choice_cl154sz820069266mvt2rla5c</correctResponsePattern>
+    <correctResponsePattern>choice_clsx143tx0019356xkwkbs0b6</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl154rh8x0067266m46zenscc</id>
+    <description lang="en-US">Is any of the information confidential or sensitive?&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl154rh8x0068266mx80dvvgv</id>
+    <description lang="en-US">Are there any people or groups who may have their privacy breached?&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl154sz820069266mvt2rla5c</id>
+    <description lang="en-US">Is there a chance this post could go viral or reach beyond the intended audience? </description>
+  </component>
+    <component>
+    <id>choice_cl154tcxe006a266mzdj387oi</id>
+    <description lang="en-US">Does my profile picture capture my best angle?&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_clsx143tx0019356xkwkbs0b6</id>
+    <description lang="en-US">In a video post: is there anything in the video that needs to be censored or blurred?</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/-qk5shHIO5k_slQSj7jnusEbfvtEU69B/cl1545jrz001n266m2unzk6gj" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">What is your digital identity? Check all that apply.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cl1545jrz001o266mh3quffyz</correctResponsePattern>
+    <correctResponsePattern>choice_cl1545jrz001q266mqeal37zt</correctResponsePattern>
+    <correctResponsePattern>choice_cl1545jrz001r266m5rrqddfj</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cl1545jrz001o266mh3quffyz</id>
+    <description lang="en-US">Digital identity is a term for our presence in online and digital spaces.</description>
+  </component>
+    <component>
+    <id>choice_cl1545jrz001q266mqeal37zt</id>
+    <description lang="en-US">Digital identity is another name for our profiles on social media apps.&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cl1545jrz001r266m5rrqddfj</id>
+    <description lang="en-US">Digital identity includes the traces we leave behind passively while we look at internet sites, shop or read online.</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/-qk5shHIO5k_slQSj7jnusEbfvtEU69B/clp86ku7t00u5356xjxu5ypyy" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">True or False: it is appropriate to be logged into your personal accounts such as a personal &amp;nbsp;gmail account or social media on your work phone.</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_clp86ku7v00u7356xfccyyz77</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_clp86ku7v00u6356xppll2q15</id>
+    <description lang="en-US">True</description>
+  </component>
+    <component>
+    <id>choice_clp86ku7v00u7356xfccyyz77</id>
+    <description lang="en-US">False</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/TLGH-lHnlmg5SN702Rq78e9lwcQQ5fu9" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://K2sJrTIE9bBMxlUJMHsW8ubF0TUFPUik_rise/2K-FlM0rheb_OSShYHNvu4I1RY0BqyjF" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
